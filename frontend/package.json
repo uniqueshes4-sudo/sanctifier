@@ -39,7 +39,7 @@
     "license-checker": "^25.0.1",
     "@axe-core/playwright": "^4.14.1",
     "@commitlint/cli": "^20.5.3",
-    "@commitlint/config-conventional": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.3",
     "@playwright/test": "^1.65.2",
     "@storybook/addon-a11y": "^8.6.19",
     "@storybook/addon-essentials": "^8.6.14",
